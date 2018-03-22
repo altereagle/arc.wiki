@@ -18,8 +18,6 @@
 
 ### arc.microservice-very-random-generator
 * TODO: A random generator for Arc
-* TODO: Update the library name on npm
 
-### [arc.microservice-weather](https://www.npmjs.com/package/arc-weather)
-* A weather reporter for Arc
-* TODO: Update the library name on npm
+### arc.microservice-weather
+* TODO: A weather reporter for Arc
