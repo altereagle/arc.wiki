@@ -14,7 +14,7 @@
 * TODO: Reality Augmentation for Arc
 
 ### [arc.microservice-social-media](https://www.npmjs.com/package/arc.microservice-social-media)
-* TODO: Social Media Integration for Arc
+* Social Media Integration for Arc
 
 ### [arc.microservice-very-random-generator](https://www.npmjs.com/package/arc-very-random-generator)
 * A random generator for Arc
