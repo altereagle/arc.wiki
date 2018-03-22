@@ -16,8 +16,8 @@
 ### [arc.microservice-social-media](https://www.npmjs.com/package/arc.microservice-social-media)
 * Social Media Integration for Arc
 
-### [arc.microservice-very-random-generator](https://www.npmjs.com/package/arc-very-random-generator)
-* A random generator for Arc
+### arc.microservice-very-random-generator
+* TODO: A random generator for Arc
 * TODO: Update the library name on npm
 
 ### [arc.microservice-weather](https://www.npmjs.com/package/arc-weather)
