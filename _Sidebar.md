@@ -1,4 +1,4 @@
-* [Overview](https://github.com/altereagle/arc/wiki/Overview)
+* [Overview](https://github.com/altereagle/arc/wiki/Home)
 * Guides
   * [Create an App](https://github.com/altereagle/arc/wiki/App-Creation)
   * [Create a Microservice](https://github.com/altereagle/arc/wiki/Microservice-Creation)
