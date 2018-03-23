@@ -1,4 +1,5 @@
 ### Microservices are Modules
+> /microservice/example/index.js
 ```javascript
 module.exports = () => {
   return `This module says hi!`;
