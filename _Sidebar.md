@@ -1,5 +1,6 @@
 * [Overview](https://github.com/altereagle/arc/wiki/Home)
   * [What are Microservices](https://github.com/altereagle/arc/wiki/Microservice-Overview)
+  * [Incoming Arguments](https://github.com/altereagle/arc/wiki/Incoming-Arguments-Overview)
   * [Global Methods](https://github.com/altereagle/arc/wiki/Global-Methods-Overview)
 * Guides
   * [Create an App](https://github.com/altereagle/arc/wiki/App-Creation)
