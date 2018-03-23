@@ -30,8 +30,8 @@ module.exports = ({incoming}) => {
 
 > /app.js
 ```javascript
-const arc          = require(`arcms`);
-const config       = {
+const arc = require(`arcms`);
+const config = {
   'My Microservice': {
     protocol   : `protocol://`,
     resource   : `example`,
