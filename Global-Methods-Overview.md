@@ -1,4 +1,5 @@
 ### Additional Process Global Methods
+> /microservice/example/index.js
 ```javascript
 module.exports = () => {
   process.send(`hello!`);
