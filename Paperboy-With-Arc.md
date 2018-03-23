@@ -39,7 +39,7 @@ const config       = {
   }
 };
 arc(config)
-  .then(()=>{
+  .then(() => {
     // ... do paperboy things here
   });
 ```
