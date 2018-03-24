@@ -11,13 +11,6 @@ A Node Microservice Framework
 npm install arcms
 ```
 
-### Start [Redis](https://redis.io/)
-* Set the **PAPERBOY_REDIS_URL** in your `.env` file
-* Start Redis in _Service Mode (Recommended)_
-```bash
-sudo service redis-server start
-```
-
 ### Overview
 ### Apps
   * What is an Arc App?
