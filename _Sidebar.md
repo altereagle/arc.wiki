@@ -15,7 +15,6 @@
 ### Extensions
   * *[How to create an Arc Extension](https://github.com/altereagle/arc/wiki/Extension-Creation)*
 ### Communication
-  * How do microservices and Apps communicate?
   * [How to use Paperboy](https://github.com/altereagle/arc/wiki/Paperboy-With-Arc)
 ---
 ### Network
