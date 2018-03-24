@@ -35,4 +35,4 @@ npm install arcms
 ---
 ### Network
   * [Official Microservices](https://github.com/altereagle/arc/wiki/Supported-Microservices)
-  * [Official Extensions](https://github.com/altereagle/arc/wiki/Supported-Extensions)reagle/arc/wiki/Supported-Extensions)
+  * [Official Extensions](https://github.com/altereagle/arc/wiki/Supported-Extensions)
