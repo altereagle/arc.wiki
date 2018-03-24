@@ -1,5 +1,5 @@
-TODO: List env options
-TODO: Mention how the .env.template already exists, and can be renamed and set.
+* TODO: List env options
+* TODO: Mention how the .env.template already exists, and can be renamed and set.
 ```
 ARC_APP_NAME=""
 ARC_API_KEY=""
