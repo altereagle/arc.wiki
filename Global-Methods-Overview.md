@@ -1,4 +1,3 @@
-> path: **/microservice/example/index.js**
 ```javascript
 module.exports = () => {
   process.send(`hello!`);
