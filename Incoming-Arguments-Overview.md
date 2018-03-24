@@ -1,4 +1,3 @@
-### Incoming Arguments
 > path: **/microservice/example/index.js**
 ```javascript
 module.exports = ({settings, incoming}) => {
