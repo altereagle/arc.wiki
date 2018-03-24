@@ -5,8 +5,8 @@
     * [Global Methods](https://github.com/altereagle/arc/wiki/Global-Methods-Overview)
     * [Outgoing Data](https://github.com/altereagle/arc/wiki/Outgoing-Data-Overview)
     * *[How to create a Microservice](https://github.com/altereagle/arc/wiki/Microservice-Creation)*
-  * App
-    * What is an App
+  * Apps
+    * What is an Arc App?
 * Guides
   * [Apps](https://github.com/altereagle/arc/wiki/App-Creation)
   * [Extensions](https://github.com/altereagle/arc/wiki/Extension-Creation)
