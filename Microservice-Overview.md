@@ -1,4 +1,3 @@
-### Microservices are Modules
 > path: **/microservice/example/index.js**
 ```javascript
 module.exports = () => {
