@@ -1,3 +1,10 @@
-* TODO: How to create a microservice that runs with arc
-* TODO: What data is passed to the microservice from arc
-* TODO: How to communicate between microservices using arc
+1. Create a folder called `microservice`
+2. Within that folder create a folder with the **name** of the microservice
+3. Within the folder that is the name of the microservice, create an `index.js` file
+> /microservice/example/index.js
+4. Create a node module that exports a function. This is your microservice.  It can do whatever you want it to do.
+```javascript
+module.exports = () => {
+  return `Hello, World!`
+};
+```
