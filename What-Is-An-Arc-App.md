@@ -18,6 +18,7 @@
 ---
 
 ### Benefits
+  * TODO: Why build an app this way
   * TODO: Infrastructure
   * TODO: Scale
   * TODO: Deployment
