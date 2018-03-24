@@ -17,4 +17,9 @@
 ```
 ---
 
-#### An Arc App is an app with at least one microservice defined in the microservice manifest.
+### Benefits
+  * TODO: Infrastructure
+  * TODO: Scale
+  * TODO: Deployment
+  * TODO: Expansion
+  * TODO: Onboarding
