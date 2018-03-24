@@ -1,3 +1,3 @@
 * TODO: Microservice Manifests
 * TODO: How to create a file
-* TODO: Maybe absorb the microservice details
+* TODO: Maybe link to the microservice details like incoming data etc
