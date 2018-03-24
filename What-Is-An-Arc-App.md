@@ -4,5 +4,11 @@
   * If you install redis locally, **don't forget to start it up before running Arc.**
   * We recommend running Redis as a background service. 
   * `sudo service redis-server start`
-
+  * If you do not have a valid Redis server connection you will see this error when trying to start Arc.
+```
+[ioredis] Unhandled error event: Error: connect ECONNREFUSED 127.0.0.1:6379                              
+    at Object._errnoException (util.js:1041:11)                                                          
+    at _exceptionWithHostPort (util.js:1064:20)                                                          
+    at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1153:14)
+```
 * TODO: Arc App Example
