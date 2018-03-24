@@ -1,21 +1,22 @@
-* [Overview](https://github.com/altereagle/arc/wiki/Home)
-* Microservice
+### [Overview](https://github.com/altereagle/arc/wiki/Home)
+### Microservice
   * [What are Microservices?](https://github.com/altereagle/arc/wiki/Microservice-Overview)
   * [Incoming Arguments](https://github.com/altereagle/arc/wiki/Incoming-Arguments-Overview)
   * [Global Methods](https://github.com/altereagle/arc/wiki/Global-Methods-Overview)
   * [Outgoing Data](https://github.com/altereagle/arc/wiki/Outgoing-Data-Overview)
   * *[How to create a Microservice](https://github.com/altereagle/arc/wiki/Microservice-Creation)*
-* Apps
+### Apps
   * What is an Arc App?
   * Adding Microservices
   * App Settings
   * Using Arc Extensions
   * *[How to create an Arc App](https://github.com/altereagle/arc/wiki/App-Creation)*
-* Extensions
+### Extensions
   * *[How to create an Arc Extension](https://github.com/altereagle/arc/wiki/Extension-Creation)*
-* Communication
+### Communication
   * How do microservices and Apps communicate?
   * [How to use Paperboy](https://github.com/altereagle/arc/wiki/Paperboy-With-Arc)
-* Network
+---
+### Network
   * [Official Microservices](https://github.com/altereagle/arc/wiki/Supported-Microservices)
   * [Official Extensions](https://github.com/altereagle/arc/wiki/Supported-Extensions)
