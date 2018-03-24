@@ -6,8 +6,6 @@
 
 A Node Microservice Framework
 
-[Developer Stories](https://www.pivotaltracker.com/n/projects/2148007)
-
 ### Install
 ```bash
 npm install arcms
