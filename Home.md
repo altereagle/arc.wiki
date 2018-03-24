@@ -19,6 +19,7 @@ npm install arcms
   * Adding Microservices
   * App Settings
   * Using Arc Extensions
+  * Environmental variables
   * *[How to create an Arc App](https://github.com/altereagle/arc/wiki/App-Creation)*
 ### Microservice
   * [What are Microservices?](https://github.com/altereagle/arc/wiki/Microservice-Overview)
