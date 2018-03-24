@@ -1,4 +1,3 @@
-### Additional Process Global Methods
 > path: **/microservice/example/index.js**
 ```javascript
 module.exports = () => {
@@ -8,7 +7,7 @@ module.exports = () => {
 };
 ```
 
-* Arc adds methods to the default process global.
+* Arc adds methods to the process global.
 * These additional methods are **available only within Arc microservices**.
 
 | method | description |
