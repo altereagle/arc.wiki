@@ -1,2 +1,2 @@
-### arc.extension-api
-* TODO: Update extension api readme, then link to it here
+### [arc.extension-api](https://www.npmjs.com/package/arc.extension-api)
+* TODO: Update api extension, then link to it here
