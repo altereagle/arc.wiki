@@ -23,7 +23,7 @@
   'Another Microservice': {
     resource: `does-something-different`,
     description: `This one does something different.`
-  },
+  }
 }
 ```
 * This is an example of a manifest with multiple microservices ☝️ 
