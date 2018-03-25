@@ -1,4 +1,4 @@
-### Written with ❤️ in JavaScript, ran care using Node
+### Written with ❤️ in JavaScript, ran with ❤️ using Node
 * Arc is written for JavaScript/Node developers by JavaScript/Node developers who love the craft.
 * Most of the code is commented using Markdown and can be viewed as pretty HTML pages.
 * Feel free to open issues or leave comments if you notice anything, or fall in love with Node 😄.
