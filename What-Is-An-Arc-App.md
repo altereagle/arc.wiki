@@ -1,7 +1,7 @@
 ### Benefits
 * Arc apps help you keep your app organized by separating similar functionality into microservices.
 * Arc makes use of Node's multi-threaded architecture so that your system can be better optimized.
-* Arc tracks metrics and automatically manages computational resources.
+* Arc tracks metrics and automatically scales, manages resources, and distributes work.
 * Arc is expandable using extensions
 * Arc microservies are compatible with other Arc apps, so you can share resources between projects easily.
 
