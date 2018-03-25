@@ -8,7 +8,7 @@ const manifest = {
 
 arc(manifest);
 ```
-* To include microservices in an Arc app you simply define the microservices in a **manifest** and pass it as the first argument in your app.
+* To include microservices in an Arc app you simply define the microservices in a **[manifest](https://github.com/altereagle/arc/wiki/Manifests)** and pass it as the first argument in your app.
 
 > file: **/microservice/example/index.js**
 ```javascript
