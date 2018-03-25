@@ -14,7 +14,7 @@
    * If you need to know more about environmental variables [look here.](https://github.com/altereagle/arc/wiki/Environmental-Variables)
 * If you install Redis locally, **don't forget to start it up before running Arc.**
   * We recommend running Redis as a background service. 
-  * `sudo service redis-server start`
+    > `sudo service redis-server start`
 * If you do not have a valid Redis connection you will see this error when trying to start Arc.
 ```
 [ioredis] Unhandled error event: Error: connect ECONNREFUSED 127.0.0.1:6379                              
