@@ -1,3 +1,10 @@
+### Benefits
+* Arc apps help you keep your app organized by separating similar functionality into microservices.
+* Arc makes use of Node's multi-threaded architecture so that your system can be better optimized.
+* Arc tracks metrics and automatically manages computational resources.
+* Arc is expandable using extensions
+* Arc microservies are compatable with other Arc Apps, so you can share resources between projects easily.
+
 ### Requirements
 #### Node
 * Arc *requires* [Node 8](https://nodejs.org/en/blog/release/v8.0.0/) or higher.  You can download the [latest version of Node here](nodejs.org).
@@ -15,12 +22,3 @@
     at _exceptionWithHostPort (util.js:1064:20)                                                          
     at TCPConnectWrap.afterConnect [as oncomplete] (net.js:1153:14)
 ```
----
-
-### Benefits
-  * TODO: Why build an app this way
-  * TODO: Infrastructure
-  * TODO: Scale
-  * TODO: Deployment
-  * TODO: Expansion
-  * TODO: Onboarding
