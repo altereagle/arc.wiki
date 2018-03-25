@@ -20,6 +20,7 @@ npm install arcms
   * *[How to create an Arc App](https://github.com/altereagle/arc/wiki/App-Creation)*
 ### Microservice
   * [What are Microservices?](https://github.com/altereagle/arc/wiki/Microservice-Overview)
+  * [Microservice Manifests](https://github.com/altereagle/arc/wiki/Manifests)
   * [Incoming Arguments](https://github.com/altereagle/arc/wiki/Incoming-Arguments-Overview)
   * [Global Methods](https://github.com/altereagle/arc/wiki/Global-Methods-Overview)
   * [Outgoing Data](https://github.com/altereagle/arc/wiki/Outgoing-Data-Overview)
