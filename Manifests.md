@@ -1,5 +1,5 @@
 ### Manifest
-* ⚠️ In order to include microservices in an App, the microservices **needs to be referenced in a manifest**.
+* In order to include microservices in an App, the microservices **needs to be referenced in a manifest**.
 * A manifest contains settings for microservices.
 * A manifest is a standard JavaScript object.
 * The root keys of the manifest, `{'key':{}}` are used as the **names of the microservices**.
