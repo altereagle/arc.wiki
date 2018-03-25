@@ -6,7 +6,7 @@ const arc = require(`arcms`);
 
 const manifest = {
   'My Microservice': {
-    resource: `example`, // This will look for an index.js in, /microservice/example
+    resource: `example`,
     description: `This is an example microservice.`
   }
 };
