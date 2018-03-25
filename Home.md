@@ -34,4 +34,5 @@ npm install arcms
   * [Official Extensions](https://github.com/altereagle/arc/wiki/Supported-Extensions)
 ---
 ### Development
+  * [The Code](https://github.com/altereagle/arc/wiki/The-Code)
   * [User Stories](https://www.pivotaltracker.com/n/projects/2148007)
