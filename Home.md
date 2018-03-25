@@ -11,7 +11,6 @@ A Node Development Framework
 npm install arcms
 ```
 
-### Overview
 ### Apps
   * [What is an Arc App?](https://github.com/altereagle/arc/wiki/What-Is-An-Arc-App)
   * [Adding Microservices](https://github.com/altereagle/arc/wiki/Adding-Microservices)
