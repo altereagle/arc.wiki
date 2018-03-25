@@ -1,2 +1,2 @@
 ### [arc.extension-api](https://www.npmjs.com/package/arc.extension-api)
-* TODO: Update api extension, then link to it here
+* Adds web API endpoints to microservices and an interface to view microservice stats and options.
