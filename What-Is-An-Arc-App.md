@@ -3,7 +3,7 @@
 * Arc makes use of Node's multi-threaded architecture so that your system can be better optimized.
 * Arc tracks metrics and automatically manages computational resources.
 * Arc is expandable using extensions
-* Arc microservies are compatable with other Arc Apps, so you can share resources between projects easily.
+* Arc microservies are compatable with other Arc apps, so you can share resources between projects easily.
 
 ### Requirements
 #### Node
