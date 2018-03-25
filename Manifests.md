@@ -53,4 +53,11 @@
 | option | data type | description |
 | --- | --- | --- |
 | protocol | *string* | The protocol represents the event route for transmitting microservice data around the system. |
-| paths | *array* | Paths can be read by the microservice when data is received, allowing a way for the microservice to do different things |
+| paths | *array* | Paths can be read by the microservice when data is received, allowing a way for the microservice to do different things. |
+| resource | *string* | The name of the folder the microservice is in. |
+| resourceFolder | *string* | A custom name of the folder that contains the microservice folders. |
+| description | *string* | A human readable description of what the microservice does. |
+| count | *number* | The minimum number of processes that should be running for this microservice. |
+| maxLoad | *number* | The maximum amount of requests this microservice can take on before queuing requests. |
+| startOnline | *boolean* | Determines whether or not the processes should start booted, or wait till it receives data to boot the first time. |
+| settings | *anything* | Custom data to send to the microservice that the microservice will receive with every request. |
