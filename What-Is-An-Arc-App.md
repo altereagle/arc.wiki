@@ -8,6 +8,25 @@
 ### Requirements
 #### Node
 * Arc *requires* [Node 8](https://nodejs.org/en/blog/release/v8.0.0/) or higher.  You can download the [latest version of Node here](nodejs.org).
+* If you have an older version of Node and you try to run Arc, you will get this error.
+```
+/index.js:46
+    void async function(){
+               ^^^^^^^^
+
+SyntaxError: Unexpected token function
+    at createScript (vm.js:56:10)
+    at Object.runInThisContext (vm.js:97:10)
+    at Module._compile (module.js:542:28)
+    at Object.Module._extensions..js (module.js:579:10)
+    at Module.load (module.js:487:32)
+    at tryModuleLoad (module.js:446:12)
+    at Function.Module._load (module.js:438:3)
+    at Module.runMain (module.js:604:10)
+    at run (bootstrap_node.js:389:7)
+    at startup (bootstrap_node.js:149:9)
+```
+
 #### Redis
 * Arc *requires* a [Redis](https://redis.io/) data store.  You can install Redis on your machine,  or connect remotely through a service like [Heroku](heroku.com) or [AWS(Amazon)](https://aws.amazon.com/redis/).
   * If you are connecting to a remote Redis data store make sure to set the **PAPERBOY_REDIS_URL** in your `.env` file.
