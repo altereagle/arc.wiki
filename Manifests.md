@@ -13,7 +13,7 @@
   }
 }
 ```
-* This is an example of a manifest
+* This is an example of a manifest ☝️ 
 
 ```javascript
 {
@@ -27,7 +27,7 @@
   },
 }
 ```
-* This is an example of a manifest with multiple microservices
+* This is an example of a manifest with multiple microservices ☝️ 
 
 ```javascript
 {
@@ -47,7 +47,7 @@
   }
 }
 ```
-* This is an example manifest with all the possible microservice manifest options set
+* This is an example manifest with all the possible microservice manifest options set ☝️ 
 
 ### Manifest Options
 | option | data type | description |
