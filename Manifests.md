@@ -5,7 +5,6 @@
 * The root keys of the manifest, `{'key':{}}` are used as the **names of the microservices**.
 
 ### Manifest Examples
-*This is an example of a manifest*
 ```javascript
 {
   'My Microservice': {
@@ -14,7 +13,8 @@
   }
 }
 ```
-*This is an example of a manifest with multiple microservices*
+* This is an example of a manifest
+
 ```javascript
 {
   'A Microservice': {
@@ -27,7 +27,8 @@
   },
 }
 ```
-*This is an example manifest with all the possible microservice manifest options set*
+* This is an example of a manifest with multiple microservices
+
 ```javascript
 {
   'My Complex Microservice': {
@@ -46,6 +47,7 @@
   }
 }
 ```
+* This is an example manifest with all the possible microservice manifest options set
 
 ### Manifest Options
 | option | data type | description |
