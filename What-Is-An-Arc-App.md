@@ -9,8 +9,8 @@
 #### Node
 * Arc *requires* [Node 8](https://nodejs.org/en/blog/release/v8.0.0/) or higher.  You can download the [latest version of Node here](nodejs.org).
 #### Redis
-* Arc *requires* a [Redis](https://redis.io/) data store.  You can either install one on your machine.  Or connect to one remotely through a service like [Heroku](heroku.com) or [AWS(Amazon)](https://aws.amazon.com/redis/).
-  * If you are connecting to a remote Redis server make sure to set the **PAPERBOY_REDIS_URL** in your `.env` file.
+* Arc *requires* a [Redis](https://redis.io/) data store.  You can install Redis on your machine,  or connect remotely through a service like [Heroku](heroku.com) or [AWS(Amazon)](https://aws.amazon.com/redis/).
+  * If you are connecting to a remote Redis data store make sure to set the **PAPERBOY_REDIS_URL** in your `.env` file.
    * If you need to know more about environmental variables [look here.](https://github.com/altereagle/arc/wiki/Environmental-Variables)
 * If you install Redis locally, **don't forget to start it up before running Arc.**
   * We recommend running Redis as a background service. 
