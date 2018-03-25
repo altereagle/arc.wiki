@@ -1,9 +1,7 @@
 * A microservice can be thought of as a module that is responsible for one kind of thing.
 * In the context of Arc, a module is a [Node module](https://nodejs.org/api/modules.html) with a function set to the **exports** property.
 ```javascript
-module.exports = () => {
-  return `This module says hi!`;
-};
+module.exports = () => `This module says hi!`;
 ```
 
 ### Manifest
