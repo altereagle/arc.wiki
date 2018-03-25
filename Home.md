@@ -13,11 +13,11 @@ npm install arcms
 
 ### Overview
 ### Apps
-  * What is an Arc App?
-  * Adding Microservices
-  * App Settings
-  * Using Arc Extensions
-  * Environmental variables
+  * [What is an Arc App?](https://github.com/altereagle/arc/wiki/What-Is-An-Arc-App)
+  * [Adding Microservices](https://github.com/altereagle/arc/wiki/Adding-Microservices)
+  * [App Settings](https://github.com/altereagle/arc/wiki/App-Settings)
+  * [Using Arc Extensions](https://github.com/altereagle/arc/wiki/Using-Arc-Extensions)
+  * [Environmental variables](https://github.com/altereagle/arc/wiki/Environmental-Variables)
   * *[How to create an Arc App](https://github.com/altereagle/arc/wiki/App-Creation)*
 ### Microservice
   * [What are Microservices?](https://github.com/altereagle/arc/wiki/Microservice-Overview)
@@ -28,7 +28,6 @@ npm install arcms
 ### Extensions
   * *[How to create an Arc Extension](https://github.com/altereagle/arc/wiki/Extension-Creation)*
 ### Communication
-  * How do microservices and Apps communicate?
   * [How to use Paperboy](https://github.com/altereagle/arc/wiki/Paperboy-With-Arc)
 ---
 ### Network
