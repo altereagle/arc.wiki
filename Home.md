@@ -30,8 +30,8 @@ npm install arcms
   * [How to use Paperboy](https://github.com/altereagle/arc/wiki/Paperboy-With-Arc)
 ---
 ### Network
-  * [Official Microservices](https://github.com/altereagle/arc/wiki/Supported-Microservices)
-  * [Official Extensions](https://github.com/altereagle/arc/wiki/Supported-Extensions)
+  * [Supported Microservices](https://github.com/altereagle/arc/wiki/Supported-Microservices)
+  * [Supported Extensions](https://github.com/altereagle/arc/wiki/Supported-Extensions)
 ---
 ### Development
   * [The Code](https://github.com/altereagle/arc/wiki/The-Code)
