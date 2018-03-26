@@ -24,3 +24,5 @@
 ### Development
   * [The Code](https://github.com/altereagle/arc/wiki/The-Code)
   * [User Stories](https://www.pivotaltracker.com/n/projects/2148007)
+
+![gif](https://media.giphy.com/media/kFyLfPH7FU7zW/giphy.gif)
