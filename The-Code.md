@@ -2,7 +2,7 @@
 * Arc is written for JavaScript/Node developers by JavaScript/Node developers who love the craft.
 * Most of the code is commented using Markdown and can be viewed as pretty HTML pages.
 * Feel free to open issues, pull requests, or leave comments if you notice anything or want to contribute.
-* Arc is an open source product. [(licence)](https://github.com/altereagle/arc/blob/master/LICENSE).
+* Arc is an open source product. ([licence](https://github.com/altereagle/arc/blob/master/LICENSE)).
 
 ### File Tree
 | JavaScript |
