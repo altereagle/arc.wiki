@@ -1,23 +1,9 @@
-### arc.microservice-query-runner
-* TODO: A microservice that runs database queries of various types and can return the data
-
-### arc.microservice-business-logistics
-* TODO: A mircroservice that applies business logistics
-
-### arc.microservice-cloud-services
-* TODO: Cloud services integrations for Arc
-
-### arc.microservice-iot
-* TODO: Internet of things device support for Arc
-
-### arc.microservice-reality-augmentation
-* TODO: Reality Augmentation for Arc
-
+### [arc.microservice-basic-example](https://github.com/altereagle/arc.microservice-basic-example)
+### [arc.microservice-query-runner](https://github.com/altereagle/arc.microservice-query-runner)
 ### [arc.microservice-social-media](https://www.npmjs.com/package/arc.microservice-social-media)
-* Social Media Integration for Arc
-
-### arc.microservice-very-random-generator
-* TODO: A random generator for Arc
-
-### arc.microservice-weather
-* TODO: A weather reporter for Arc
+### [arc.microservice-weather](https://github.com/altereagle/arc.microservice-weather)
+### [arc.microservice-very-random-generator](https://github.com/altereagle/arc.microservice-very-random-generator)
+### [arc.microservice-reality-augmentation](https://github.com/altereagle/arc.microservice-reality-augmentation)
+### [arc.microservice-cloud-services](https://github.com/altereagle/arc.microservice-cloud-services)
+### [arc.microservice-iot](https://github.com/altereagle/arc.microservice-iot)
+### arc.microservice-business-logistics
