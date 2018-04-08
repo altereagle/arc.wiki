@@ -25,3 +25,4 @@ arc(manifest)
 ```
 
 * You can now run this App using node. `node app.js`
+* *Make sure Redis is running `sudo service redis-server start`*
