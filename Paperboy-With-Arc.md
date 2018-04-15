@@ -2,20 +2,20 @@
 
 ```javascript
 const Paperboy = require(`paperboy-communicator`);
-const paperboy = new Paperboy({connectionName: `example`});
+const paperboy = new Paperboy();
 ```
 * A developer can uses a package called paperboy for intersystem communication and data storage between microservices.
 
 ```javascript
-paperboy.on(`protocol://my-microservice`, (data) => {
+paperboy.on(`my-microservice`, (data) => {
   console.log(data); // "Hello World!" is logged to the console
 });
 ```
-* Paperboy can listen to events from a microservice by using the protocol and the microservice name
+* Paperboy can listen to events from a microservice by using the title of the microservice
 
 ```javascript
-paperboy.trigger(`protocol://`, `Hi Microservice!`);
+paperboy.trigger(`@my-microservice`, `Hi Microservice!`);
 ```
-* Paperboy can send data to microservices by using the protocol
-* The protocol and microservice name are determined in the configurations settings for the microservice.
+
 * The best time to try to communicate to and between microservices is after Arc has started.
+* Paperboy (like Arc) uses **Redis**
