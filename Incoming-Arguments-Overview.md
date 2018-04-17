@@ -1,6 +1,6 @@
 ```javascript
 module.exports = ({settings, incoming}) => {
-  const {protocol, path, data} = incoming;
+  const {title, path, data} = incoming;
 };
 ```
 * Microsevice modules are sent information from Arc
