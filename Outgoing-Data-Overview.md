@@ -1,5 +1,5 @@
 ### Outgoing Data
-* If the module returns a value, Arc will trigger an event containing the data as a `string` using [paperboy](https://www.npmjs.com/package/paperboy-communicator)
+* If a microservice returns a value, Arc will trigger an event containing the data as a `string` using [paperboy](https://www.npmjs.com/package/paperboy-communicator)
 ```javascript
 // Automatically triggered when a microservice returns data or uses process.send(data);
 paperboy.trigger(`microservice-title`, data);
