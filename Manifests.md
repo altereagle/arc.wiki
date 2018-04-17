@@ -31,7 +31,6 @@
 ```javascript
 {
   'My Complex Microservice': {
-    protocol   : `my-protocol://`,
     paths      : [
       `do-something`,
       `do-something-else`
@@ -51,7 +50,6 @@
 ### Manifest Options
 | option | data type | description |
 | --- | --- | --- |
-| protocol | *string* | The protocol represents the event route for transmitting microservice data around the system. |
 | paths | *array* | Paths can be read by the microservice when data is received, allowing a way for the microservice to do different things. |
 | resource | *string* | The name of the folder the microservice is in. |
 | resourceFolder | *string* | A custom name of the folder that contains the microservice folders. |
