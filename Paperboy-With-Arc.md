@@ -8,13 +8,13 @@ const paperboy = new Paperboy();
 
 ```javascript
 paperboy.on(`my-microservice`, (data) => {
-  console.log(data); // "Hello World!" is logged to the console
+  console.log(data); // "Hi Microservice!" is logged to the console
 });
 ```
 * Paperboy can listen to events from a microservice by using the title of the microservice
 
 ```javascript
-paperboy.trigger(`@my-microservice`, `Hello World!`);
+paperboy.trigger(`@my-microservice`, `Hi Microservice!`);
 ```
 
 * The best time to try to communicate to and between microservices is after Arc has started.
