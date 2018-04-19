@@ -14,7 +14,7 @@ paperboy.on(`my-microservice`, (data) => {
 * Paperboy can listen to events from a microservice by using the title of the microservice
 
 ```javascript
-paperboy.trigger(`@my-microservice`, `Hi Microservice!`);
+paperboy.trigger(`@my-microservice`, `Hello World!`);
 ```
 
 * The best time to try to communicate to and between microservices is after Arc has started.
