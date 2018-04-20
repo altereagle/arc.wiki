@@ -1,6 +1,6 @@
 ### [Home](https://github.com/altereagle/arc/wiki/Home)
 ### Get Started
-  * *[How to create an Arc App](https://github.com/altereagle/arc/wiki/App-Creation)*
+  * *[How to create an Arc App](https://github.com/altereagle/arc/wiki/How-to-create-an-Arc-App)*
 ### Background
   * [What is an Arc App?](https://github.com/altereagle/arc/wiki/What-Is-An-Arc-App)
   * [Adding Microservices](https://github.com/altereagle/arc/wiki/Adding-Microservices)
