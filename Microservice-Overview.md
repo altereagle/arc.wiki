@@ -7,4 +7,4 @@ module.exports = () => `This module says hi!`;
 
 
 > ### **Whats Next?**
-> [Fill This In](url)
+> [Manifests](https://github.com/altereagle/arc/wiki/Manifests)
