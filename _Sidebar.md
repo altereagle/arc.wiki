@@ -1,6 +1,6 @@
 ### [Home](https://github.com/altereagle/arc/wiki/Home)
 ### Get Started
-  * *[How to create an Arc App](https://github.com/altereagle/arc/wiki/How-to-create-an-Arc-App)*
+  * **[How to create an Arc App](https://github.com/altereagle/arc/wiki/How-to-create-an-Arc-App)**
 ### Background
   * [What is an Arc App?](https://github.com/altereagle/arc/wiki/What-Is-An-Arc-App)
   * [Adding Microservices](https://github.com/altereagle/arc/wiki/Adding-Microservices)
@@ -12,9 +12,9 @@
   * [Incoming Arguments](https://github.com/altereagle/arc/wiki/Incoming-Arguments)
   * [Global Methods](https://github.com/altereagle/arc/wiki/Global-Methods)
   * [Outgoing Data](https://github.com/altereagle/arc/wiki/Outgoing-Data)
-  * *[How to create a Microservice](https://github.com/altereagle/arc/wiki/How-To-Create-A-Microservice)*
+  * **[How to create a Microservice](https://github.com/altereagle/arc/wiki/How-To-Create-A-Microservice)**
 ### Extensions
-  * *[How to create an Arc Extension](https://github.com/altereagle/arc/wiki/How-To-Create-An-Arc-Extension)*
+  * **[How to create an Arc Extension](https://github.com/altereagle/arc/wiki/How-To-Create-An-Arc-Extension)**
 ### Communication
   * [How to use Paperboy](https://github.com/altereagle/arc/wiki/How-To-Use-Paperboy)
 ---
