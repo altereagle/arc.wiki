@@ -29,4 +29,4 @@ arc(manifest)
 
 
 > ### **Whats Next?**
-> [Microservice Overview](https://github.com/altereagle/arc/wiki/Microservice-Overview)
+> [What is an Arc App?](https://github.com/altereagle/arc/wiki/What-Is-An-Arc-App)
