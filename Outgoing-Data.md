@@ -19,4 +19,4 @@ module.exports = () => {
 ```
 
 > ### **Whats Next?**
-> [How to Create A Microservice](https://github.com/altereagle/arc/wiki/How-To-Create-A-Microservice)
+> [Create A Microservice](https://github.com/altereagle/arc/wiki/Create-A-Microservice)
