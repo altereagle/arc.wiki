@@ -1,11 +1,11 @@
 ### [Home](https://github.com/altereagle/arc/wiki/Home)
   * [What is an Arc App?](https://github.com/altereagle/arc/wiki/What-Is-An-Arc-App)
+### Get Started
+  * *[How to create an Arc App](https://github.com/altereagle/arc/wiki/App-Creation)*
 ### Background
   * [Adding Microservices](https://github.com/altereagle/arc/wiki/Adding-Microservices)
   * [Using Arc Extensions](https://github.com/altereagle/arc/wiki/Using-Arc-Extensions)
   * [Environmental variables](https://github.com/altereagle/arc/wiki/Environmental-Variables)
-### Get Started
-  * *[How to create an Arc App](https://github.com/altereagle/arc/wiki/App-Creation)*
 ### Microservice
   * [What are Microservices?](https://github.com/altereagle/arc/wiki/Microservice-Overview)
   * [Microservice Manifests](https://github.com/altereagle/arc/wiki/Manifests)
