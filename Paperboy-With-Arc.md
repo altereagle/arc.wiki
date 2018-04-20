@@ -19,3 +19,6 @@ paperboy.trigger(`@my-microservice`, `Hi Microservice!`);
 
 * The best time to try to communicate to and between microservices is after Arc has started.
 * Paperboy (like Arc) uses **Redis**
+
+> ### **Whats Next?**
+> [Fill This In](url)
