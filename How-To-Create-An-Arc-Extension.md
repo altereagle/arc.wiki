@@ -15,4 +15,4 @@ arc.addExtension(extension, options);
 * Extensions are run when the Arc app is started using `arc()`.
 
 > ### **Whats Next?**
-> [Fill This In](url)
+> [How To Use Paperboy](https://github.com/altereagle/arc/wiki/How-To-Use-Paperboy)
