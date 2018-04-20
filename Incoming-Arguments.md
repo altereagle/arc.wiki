@@ -14,4 +14,4 @@ module.exports = ({settings, incoming}) => {
 | incoming.**data** | Any data that was sent when calling this microservice. |
 
 > ### **Whats Next?**
-> [Fill This In](url)
+> [Global Methods](https://github.com/altereagle/arc/wiki/Global-Methods)
