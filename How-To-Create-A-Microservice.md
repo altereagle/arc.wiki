@@ -10,4 +10,4 @@ module.exports = () => {
 ```
 
 > ### **Whats Next?**
-> [Fill This In](url)
+> [How To Create An Arc Extension](https://github.com/altereagle/arc/wiki/How-To-Create-An-Arc-Extension)
