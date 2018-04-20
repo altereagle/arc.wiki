@@ -12,7 +12,7 @@
   * [Incoming Arguments](https://github.com/altereagle/arc/wiki/Incoming-Arguments)
   * [Global Methods](https://github.com/altereagle/arc/wiki/Global-Methods)
   * [Outgoing Data](https://github.com/altereagle/arc/wiki/Outgoing-Data)
-  * *[How to create a Microservice](https://github.com/altereagle/arc/wiki/Microservice-Creation)*
+  * *[How to create a Microservice](https://github.com/altereagle/arc/wiki/How-To-Create-A-Microservice)*
 ### Extensions
   * *[How to create an Arc Extension](https://github.com/altereagle/arc/wiki/Extension-Creation)*
 ### Communication
