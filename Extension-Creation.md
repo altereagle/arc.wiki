@@ -13,3 +13,6 @@ arc.addExtension(extension, options);
   * The microservices the Arc app is managing
   * Any options that were passed when the extension was added to Arc
 * Extensions are run when the Arc app is started using `arc()`.
+
+> ### **Whats Next?**
+> [Fill This In](url)
