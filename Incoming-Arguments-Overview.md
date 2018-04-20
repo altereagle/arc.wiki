@@ -12,3 +12,6 @@ module.exports = ({settings, incoming}) => {
 | incoming.**title** | The title of this microservice. |
 | incoming.**path** | The protocol path that was used when calling this microservice. |
 | incoming.**data** | Any data that was sent when calling this microservice. |
+
+> ### **Whats Next?**
+> [Fill This In](url)
