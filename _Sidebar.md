@@ -14,7 +14,7 @@
   * [Outgoing Data](https://github.com/altereagle/arc/wiki/Outgoing-Data)
   * *[How to create a Microservice](https://github.com/altereagle/arc/wiki/How-To-Create-A-Microservice)*
 ### Extensions
-  * *[How to create an Arc Extension](https://github.com/altereagle/arc/wiki/Extension-Creation)*
+  * *[How to create an Arc Extension](https://github.com/altereagle/arc/wiki/How-To-Create-An-Arc-Extension)*
 ### Communication
   * [How to use Paperboy](https://github.com/altereagle/arc/wiki/Paperboy-With-Arc)
 ---
