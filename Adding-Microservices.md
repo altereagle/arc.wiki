@@ -18,4 +18,4 @@ module.exports = () => `This is an example microservice module!`;
 * If you want to change the default microservice folder, you can do so by adding and setting the **resourceFolder** property in the manifest for that microservice.
 
 > ### **Whats Next?**
-> [Fill This In](url)
+> [Using Arc Extensions](https://github.com/altereagle/arc/wiki/Using-Arc-Extensions)
