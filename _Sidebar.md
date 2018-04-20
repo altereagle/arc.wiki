@@ -8,7 +8,7 @@
   * [Environmental Variables](https://github.com/altereagle/arc/wiki/Environmental-Variables)
 ### Microservice
   * [What are Microservices?](https://github.com/altereagle/arc/wiki/Microservice-Overview)
-  * [Microservice Manifests](https://github.com/altereagle/arc/wiki/Manifests)
+  * [Microservice Manifests](https://github.com/altereagle/arc/wiki/Microservice-Manifests)
   * [Incoming Arguments](https://github.com/altereagle/arc/wiki/Incoming-Arguments-Overview)
   * [Global Methods](https://github.com/altereagle/arc/wiki/Global-Methods-Overview)
   * [Outgoing Data](https://github.com/altereagle/arc/wiki/Outgoing-Data-Overview)
