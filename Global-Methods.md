@@ -19,4 +19,4 @@ module.exports = () => {
 | process.**paperboy** |  This is a reference to the intersystem communication method, paperboy. <br/> *["How to use Paperboy"](https://github.com/altereagle/arc/wiki/Paperboy-With-Arc)* |
 
 > ### **Whats Next?**
-> [Fill This In](url)
+> [Outgoing Data](https://github.com/altereagle/arc/wiki/Outgoing-Data)
