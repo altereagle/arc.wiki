@@ -13,4 +13,4 @@ npm install arcms
 ```
 
 > ### **Get Started**
-> [What is an Arc App?](https://github.com/altereagle/arc/wiki/What-Is-An-Arc-App)
+> [Create An Arc App](https://github.com/altereagle/arc/wiki/create-an-Arc-App)
