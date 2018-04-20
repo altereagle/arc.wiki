@@ -7,4 +7,4 @@ module.exports = () => `This module says hi!`;
 
 
 > ### **Whats Next?**
-> [Manifests](https://github.com/altereagle/arc/wiki/Manifests)
+> [Microservice Manifests](https://github.com/altereagle/arc/wiki/Manifests)
