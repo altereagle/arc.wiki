@@ -16,7 +16,7 @@
 ### Extensions
   * *[How to create an Arc Extension](https://github.com/altereagle/arc/wiki/How-To-Create-An-Arc-Extension)*
 ### Communication
-  * [How to use Paperboy](https://github.com/altereagle/arc/wiki/Paperboy-With-Arc)
+  * [How to use Paperboy](https://github.com/altereagle/arc/wiki/How-To-Use-Paperboy)
 ---
 ### Network
   * [Supported Microservices](https://github.com/altereagle/arc/wiki/Supported-Microservices)
