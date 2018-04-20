@@ -17,3 +17,6 @@ module.exports = () => {
 | process.**cache("key", "value")** | This method will save a string value to the cache. |
 | process.**cache("key")** |  This method can also retrieve some cached value by key.  <br/> *If no argument is sent, it will retrieve the last cached value for this microservice.* |
 | process.**paperboy** |  This is a reference to the intersystem communication method, paperboy. <br/> *["How to use Paperboy"](https://github.com/altereagle/arc/wiki/Paperboy-With-Arc)* |
+
+> ### **Whats Next?**
+> [Fill This In](url)
