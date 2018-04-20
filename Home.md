@@ -11,3 +11,6 @@ A Node Development Microservice Framework
 ```bash
 npm install arcms
 ```
+
+> ### **Get Started**
+> [What is an Arc App?](https://github.com/altereagle/arc/wiki/What-Is-An-Arc-App)
