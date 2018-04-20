@@ -27,4 +27,4 @@ ARC_CODECLIMATE_COVERAGE_BADGE_IMG_URL=""
 
 
 > ### **Whats Next?**
-> [Fill This In](url)
+> [How to Create an Arc App](https://github.com/altereagle/arc/wiki/App-Creation)
