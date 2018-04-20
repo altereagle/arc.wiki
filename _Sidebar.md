@@ -9,7 +9,7 @@
 ### Microservice
   * [What are Microservices?](https://github.com/altereagle/arc/wiki/What-are-Microservices)
   * [Microservice Manifests](https://github.com/altereagle/arc/wiki/Microservice-Manifests)
-  * [Incoming Arguments](https://github.com/altereagle/arc/wiki/Incoming-Arguments-Overview)
+  * [Incoming Arguments](https://github.com/altereagle/arc/wiki/Incoming-Arguments)
   * [Global Methods](https://github.com/altereagle/arc/wiki/Global-Methods-Overview)
   * [Outgoing Data](https://github.com/altereagle/arc/wiki/Outgoing-Data-Overview)
   * *[How to create a Microservice](https://github.com/altereagle/arc/wiki/Microservice-Creation)*
